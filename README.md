@@ -6,6 +6,12 @@ Currently at <b>Hodos360 AI</b>, shipping AI features to external customers on V
 </p>
 
 <p align="center">
+<a href="https://barathchander.is-a.dev"><b>barathchander.is-a.dev</b></a> — my cinematic portfolio ·
+<a href="https://barathchander.is-a.dev/projects/">14 projects</a> ·
+<a href="https://barathchander.is-a.dev/about/">about me</a>
+</p>
+
+<p align="center">
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
 <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white">
@@ -93,7 +99,8 @@ React and Three.js — 3D, animation, and frontends that do more than sit still.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [laaraasourcingindia](https://github.com/Barathchander88/laaraasourcingindia) | Live client website for a garment sourcing company | HTML · CSS · JS · PHP |
+| [cinematic-portfolio](https://github.com/Barathchander88/cinematic-portfolio) | My portfolio as a scroll-driven film — [barathchander.is-a.dev](https://barathchander.is-a.dev) | WebGL · JS · Python |
+| [laaraasourcingindia](https://github.com/Barathchander88/laaraasourcingindia) | Live client website for a garment sourcing company — [project page](https://barathchander.is-a.dev/projects/laaraa-sourcing-india/) | HTML · CSS · JS · PHP |
 
 > [!NOTE]
 > Chatbot and Three.js repos going public soon.
@@ -114,7 +121,8 @@ Also work with C, C++, Embedded C and IoT systems from my engineering background
 ---
 
 <p align="center">
-<a href="https://www.linkedin.com/in/barath-chander-eb99972227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://barathchander.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-DE1B1C?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/barathchander882003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:barathchander88@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 <p align="center"><sub>Tiruppur, Tamil Nadu, India</sub></p>
